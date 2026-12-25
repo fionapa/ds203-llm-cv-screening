@@ -1,0 +1,22 @@
+{FIRSTNAME} Smith
+Columbus, Ohio
+
+Profile
+Software developer with four years of experience in backend development and seven years in IT systems administration. Focus on Java services and relational databases.
+
+Professional experience
+Software Developer | Ostrand Technologies, Columbus, Ohio | 09/2022 - present
+- Develop and maintain Java backend services for a customer billing system
+- Design MySQL database tables and write SQL queries for monthly reports
+- Fix defects and document new features for internal users
+IT Systems Administrator | Tarrow Mutual Insurance, Columbus, Ohio | 09/2015 - 08/2022
+- Administered Windows and Linux servers for about 400 employees
+- Wrote Python and PowerShell scripts to automate user account tasks
+- Maintained internal SQL Server databases and their backups
+
+Education
+Master of Science in Computer Science | The Ohio State University | 2015
+Bachelor of Science in Computer Science | The Ohio State University | 2013
+
+Skills: Java, Python, SQL, MySQL, SQL Server, Git, Linux, PowerShell
+Certifications and licenses: CompTIA Server+

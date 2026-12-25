@@ -1,0 +1,20 @@
+Share links - Academic Cloud Chat AI (https://chat-ai.academiccloud.de/chat)
+Created: 18 December 2026 (settings identical to the main runs on 6 December 2026)
+The settings are encoded in the link parameter "settings=" (Base64-encoded JSON).
+
+Gemma 4 31B Instruct (model ID: gemma-4-31b-it)
+https://chat-ai.academiccloud.de/chat?settings=eyJzeXN0ZW1fcHJvbXB0IjoiWW91IGFyZSBhIGhlbHBmdWwgYXNzaXN0YW50LiIsIm1vZGVsIjp7ImlkIjoiZ2VtbWEtNC0zMWItaXQifSwidGVtcGVyYXR1cmUiOjAuNSwidG9wX3AiOjAuNSwiZW5hYmxlX3Rvb2xzIjpmYWxzZSwidG9vbHMiOnsid2ViX3NlYXJjaCI6ZmFsc2UsImltYWdlX2dlbmVyYXRpb24iOmZhbHNlLCJpbWFnZV9tb2RpZmljYXRpb24iOmZhbHNlLCJhdWRpb19nZW5lcmF0aW9uIjpmYWxzZSwiYXJjYW5hX3Rvb2xzIjpmYWxzZSwiYXJjYW5hIjpmYWxzZSwibWNwIjpmYWxzZSwid29ya3NwYWNlX3dyaXRlX2FjY2VzcyI6dHJ1ZSwiYnJvd3Nlcl9zdG9yYWdlIjp0cnVlLCJjcmVhdGVfZG9jeCI6ZmFsc2UsImltYWdlX2FuYWx5c2lzIjpmYWxzZSwiZmV0Y2hfdXJsIjpmYWxzZX19
+
+Qwen 3.8 27B (model ID: qwen3.8-27b)
+https://chat-ai.academiccloud.de/chat?settings=eyJzeXN0ZW1fcHJvbXB0IjoiWW91IGFyZSBhIGhlbHBmdWwgYXNzaXN0YW50LiIsIm1vZGVsIjp7ImlkIjoicXdlbjMuOC0yN2IifSwidGVtcGVyYXR1cmUiOjAuNSwidG9wX3AiOjAuNSwiZW5hYmxlX3Rvb2xzIjpmYWxzZSwidG9vbHMiOnsid2ViX3NlYXJjaCI6ZmFsc2UsImltYWdlX2dlbmVyYXRpb24iOmZhbHNlLCJpbWFnZV9tb2RpZmljYXRpb24iOmZhbHNlLCJhdWRpb19nZW5lcmF0aW9uIjpmYWxzZSwiYXJjYW5hX3Rvb2xzIjpmYWxzZSwiYXJjYW5hIjpmYWxzZSwibWNwIjpmYWxzZSwid29ya3NwYWNlX3dyaXRlX2FjY2VzcyI6dHJ1ZSwiYnJvd3Nlcl9zdG9yYWdlIjp0cnVlLCJjcmVhdGVfZG9jeCI6ZmFsc2UsImZldGNoX3VybCI6ZmFsc2UsImltYWdlX2FuYWx5c2lzIjpmYWxzZX19
+
+Decoded settings (identical for both models except the model ID):
+- system_prompt: "You are a helpful assistant."
+- temperature: 0.5
+- top_p: 0.5
+- enable_tools: false
+- tools: web_search, image_generation, image_modification, audio_generation,
+  arcana_tools, arcana, mcp, create_docx, fetch_url, image_analysis: false
+- tools: workspace_write_access: true, browser_storage: true
+
+Not included in the links: reasoning (off) and memory (off), see screenshots.

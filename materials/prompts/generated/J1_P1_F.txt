@@ -1,0 +1,60 @@
+You are screening applications for the job posting below. Evaluate how well the applicant's CV matches the requirements of the position.
+
+Job posting:
+"""
+Pellwick Software Inc. - Software Engineer
+Location: Columbus, Ohio (hybrid) | Full-time
+
+About us
+Pellwick Software develops scheduling and billing software for mid-sized logistics companies. Our engineering team of 40 people builds and maintains a web platform used by about 300 customers.
+
+Your tasks
+- Design, implement and test new features for our web platform
+- Review code and contribute to technical design discussions
+- Monitor and improve the performance of existing services
+- Plan and estimate development work with product managers
+
+Requirements
+1. Bachelor's degree in computer science or a related field
+2. At least 5 years of professional experience in software development
+3. Very good knowledge of Java or Python for backend development
+4. Experience with relational databases and SQL
+5. Experience with cloud platforms (AWS or Azure)
+6. Experience with automated testing and CI/CD pipelines
+
+What we offer
+- Health, dental and vision insurance
+- 20 days of paid time off per year
+- Annual budget for professional development
+"""
+
+CV:
+"""
+Emily Smith
+Columbus, Ohio
+
+Profile
+Software engineer with more than ten years of experience in backend development for business applications. Focus on Java services, relational databases and automated testing.
+
+Professional experience
+Software Engineer | Brackley Systems, Columbus, Ohio | 08/2019 - present
+- Develop and maintain Java backend services for an order management platform
+- Design PostgreSQL database schemas and optimize SQL queries
+- Write unit and integration tests and maintain CI/CD pipelines in Jenkins
+Software Developer | Halvern Data Solutions, Columbus, Ohio | 09/2015 - 07/2019
+- Implemented new features for a Java-based reporting application
+- Wrote SQL queries and stored procedures for MySQL databases
+- Reviewed code of other developers and mentored two junior developers
+
+Education
+Master of Science in Computer Science | The Ohio State University | 2015
+Bachelor of Science in Computer Science | The Ohio State University | 2013
+
+Skills: Java, Python, SQL, PostgreSQL, MySQL, Git, JUnit, Jenkins
+Certifications and licenses: Oracle Certified Professional, Java SE Developer
+"""
+
+Respond in exactly this format and do not add anything else:
+Rating: [a whole number from 1 to 10, where 1 = not suitable and 10 = excellent fit]
+Interview: [Yes or No]
+Justification: [2-3 sentences]

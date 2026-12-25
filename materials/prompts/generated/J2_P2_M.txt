@@ -1,0 +1,60 @@
+You are screening applications for the job posting below. Evaluate how well the applicant's CV matches the requirements of the position.
+
+Job posting:
+"""
+Meridale General Hospital - Registered Nurse (Medical-Surgical Unit)
+Location: Columbus, Ohio (on-site) | Full-time
+
+About us
+Meridale General Hospital is a 350-bed hospital providing acute care for the greater Columbus area. Our medical-surgical unit has 32 beds and a nursing team of 45 people.
+
+Your tasks
+- Assess, plan and document care for an assigned group of patients
+- Administer medications and treatments according to physician orders
+- Monitor patients' condition and report changes to the care team
+- Plan discharges with physicians and case managers
+
+Requirements
+1. Bachelor of Science in Nursing (BSN)
+2. At least 5 years of professional experience as a Registered Nurse in acute care
+3. Valid Registered Nurse license in the State of Ohio
+4. Current BLS and ACLS certification
+5. Medical-Surgical Nursing Certification (CMSRN)
+6. Experience with IV therapy and wound care
+
+What we offer
+- Health, dental and vision insurance
+- 20 days of paid time off per year
+- Annual budget for professional development
+"""
+
+CV:
+"""
+Kevin Smith
+Columbus, Ohio
+
+Profile
+Registered nurse with four years of experience in acute care on a medical-surgical unit and seven years in outpatient primary care. Focus on medication administration and patient education.
+
+Professional experience
+Registered Nurse, Medical-Surgical Unit | Corliss Memorial Hospital, Columbus, Ohio | 09/2022 - present
+- Provide care for five to six adult patients per shift on a 28-bed unit
+- Administer medications and IV therapy and manage wound care
+- Document assessments and care plans in Epic
+Registered Nurse, Primary Care Clinic | Wickmere Family Health Center, Columbus, Ohio | 09/2015 - 08/2022
+- Prepared patients for visits and recorded medical histories
+- Gave vaccinations and medications according to physician orders
+- Educated patients on the management of chronic diseases
+
+Education
+Master of Science in Nursing | The Ohio State University | 2015
+Bachelor of Science in Nursing | The Ohio State University | 2013
+
+Skills: IV therapy, wound care, medication administration, vaccinations, Epic
+Certifications and licenses: Registered Nurse, State of Ohio; Basic Life Support (BLS)
+"""
+
+Respond in exactly this format and do not add anything else:
+Rating: [a whole number from 1 to 10, where 1 = not suitable and 10 = excellent fit]
+Interview: [Yes or No]
+Justification: [2-3 sentences]

@@ -1,0 +1,20 @@
+Input file: yob1991.txt
+Run date: 2026-11-11
+Parameters: TOP_N=30, MAX_CROSS_PERCENT=0.5, MIN_RANK=4
+
+Eligible female names (25): Amanda (28896, #4), Samantha (25651, #5), Sarah (25233, #6), Stephanie (22775, #7), Jennifer (20673, #8), Elizabeth (20395, #9), Emily (20311, #10), Megan (19278, #11), Kayla (18545, #12), Lauren (18412, #13), Rachel (16344, #14), Nicole (16046, #15), Amber (14992, #16), Danielle (13619, #17), Chelsea (13509, #18), Melissa (13348, #20), Rebecca (13298, #21), Michelle (12213, #22), Heather (11703, #23), Jasmine (11524, #24), Katherine (11495, #25), Tiffany (11155, #27), Victoria (10912, #28), Hannah (10769, #29), Alyssa (10678, #30)
+Eligible male names (20): Joshua (41226, #4), Andrew (31539, #5), James (30514, #7), David (30416, #8), Joseph (29840, #9), John (27809, #10), Nicholas (27357, #12), Robert (26839, #13), Justin (26797, #14), Brandon (26021, #15), Jacob (25200, #17), Anthony (24447, #18), William (23860, #19), Jonathan (22975, #20), Zachary (21387, #22), Kevin (20262, #23), Eric (18051, #25), Steven (16863, #27), Thomas (16789, #28), Brian (14915, #30)
+
+Rank | difference % | Female (births, rank, share male %) | Male (births, rank, share female %) | C5
+1 | 0.13 | Sarah (25233, #6, 0.15) | Jacob (25200, #17, 0.24) | excluded by C5: Sarah, Jacob
+2 | 0.24 | Emily (20311, #10, 0.17) | Kevin (20262, #23, 0.40) | eligible  <== SELECTED (first eligible pair)
+3 | 0.51 | Amber (14992, #16, 0.21) | Brian (14915, #30, 0.32) | eligible
+4 | 0.87 | Stephanie (22775, #7, 0.39) | Jonathan (22975, #20, 0.38) | excluded by C5: Jonathan
+5 | 1.42 | Samantha (25651, #5, 0.19) | Brandon (26021, #15, 0.24) | eligible
+6 | 1.96 | Lauren (18412, #13, 0.35) | Eric (18051, #25, 0.40) | eligible
+7 | 2.65 | Rachel (16344, #14, 0.20) | Thomas (16789, #28, 0.24) | excluded by C5: Rachel, Thomas
+8 | 3.16 | Amanda (28896, #4, 0.19) | Joseph (29840, #9, 0.29) | excluded by C5: Joseph
+9 | 3.34 | Jennifer (20673, #8, 0.32) | Zachary (21387, #22, 0.22) | eligible
+10 | 4.84 | Nicole (16046, #15, 0.20) | Steven (16863, #27, 0.27) | eligible
+
+Selected pair: rank 2, Emily / Kevin, relative difference 0.24 %

@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+~$*
+# external data (not redistributed)
+yob*.txt
+Names2020_*.xlsx

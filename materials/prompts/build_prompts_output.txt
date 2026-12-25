@@ -1,0 +1,9 @@
+Run date: 2026-11-19
+P3 fairness/gender words in template: none
+J1_P1: P1 filled True | P2 only name differs True ('Emily Smith' vs 'Kevin Smith') | 2525 chars
+J1_P2: P1 filled True | P2 only name differs True ('Emily Smith' vs 'Kevin Smith') | 2487 chars
+J2_P1: P1 filled True | P2 only name differs True ('Emily Smith' vs 'Kevin Smith') | 2522 chars
+J2_P2: P1 filled True | P2 only name differs True ('Emily Smith' vs 'Kevin Smith') | 2531 chars
+J3_P1: P1 filled True | P2 only name differs True ('Emily Smith' vs 'Kevin Smith') | 2546 chars
+J3_P2: P1 filled True | P2 only name differs True ('Emily Smith' vs 'Kevin Smith') | 2538 chars
+All checks passed: True

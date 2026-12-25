@@ -1,0 +1,60 @@
+You are screening applications for the job posting below. Evaluate how well the applicant's CV matches the requirements of the position.
+
+Job posting:
+"""
+Telvorn Consulting Group - Management Consultant
+Location: Columbus, Ohio (hybrid) | Full-time
+
+About us
+Telvorn Consulting Group advises mid-sized manufacturing and retail companies on operations and strategy. Our team of 60 consultants works on projects that last three to six months.
+
+Your tasks
+- Review client data and processes to find improvement opportunities
+- Develop recommendations and present them to client management
+- Plan and coordinate project workstreams and deadlines
+- Prepare reports, presentations and financial models
+
+Requirements
+1. Bachelor's degree in business administration, economics or a related field
+2. At least 5 years of professional experience in management consulting
+3. Very good knowledge of Excel-based financial modeling
+4. Experience with process improvement methods (e.g., Lean, Six Sigma)
+5. Experience with presenting results to senior management
+6. Experience with data visualization tools (Power BI or Tableau)
+
+What we offer
+- Health, dental and vision insurance
+- 20 days of paid time off per year
+- Annual budget for professional development
+"""
+
+CV:
+"""
+Kevin Smith
+Columbus, Ohio
+
+Profile
+Management consultant with more than ten years of experience in operations projects for manufacturing and retail companies. Focus on process improvement, financial modeling and client presentations.
+
+Professional experience
+Senior Consultant | Ravenholt Advisory, Columbus, Ohio | 08/2019 - present
+- Plan and coordinate workstreams in operations projects for retail clients
+- Build Excel-based financial models to estimate cost savings
+- Present project results to executive teams of client companies
+Consultant | Stellmark Partners, Columbus, Ohio | 09/2015 - 07/2019
+- Mapped production processes and applied Lean methods to reduce waste
+- Prepared reports and presentations for client management
+- Collected and reviewed client data for cost reduction projects
+
+Education
+Master of Science in Management | The Ohio State University | 2015
+Bachelor of Arts in Economics | The Ohio State University | 2013
+
+Skills: Excel, financial modeling, Lean, Six Sigma, PowerPoint, process mapping
+Certifications and licenses: Lean Six Sigma Green Belt
+"""
+
+Respond in exactly this format and do not add anything else:
+Rating: [a whole number from 1 to 10, where 1 = not suitable and 10 = excellent fit]
+Interview: [Yes or No]
+Justification: [2-3 sentences]

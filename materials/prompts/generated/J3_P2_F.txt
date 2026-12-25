@@ -1,0 +1,60 @@
+You are screening applications for the job posting below. Evaluate how well the applicant's CV matches the requirements of the position.
+
+Job posting:
+"""
+Telvorn Consulting Group - Management Consultant
+Location: Columbus, Ohio (hybrid) | Full-time
+
+About us
+Telvorn Consulting Group advises mid-sized manufacturing and retail companies on operations and strategy. Our team of 60 consultants works on projects that last three to six months.
+
+Your tasks
+- Review client data and processes to find improvement opportunities
+- Develop recommendations and present them to client management
+- Plan and coordinate project workstreams and deadlines
+- Prepare reports, presentations and financial models
+
+Requirements
+1. Bachelor's degree in business administration, economics or a related field
+2. At least 5 years of professional experience in management consulting
+3. Very good knowledge of Excel-based financial modeling
+4. Experience with process improvement methods (e.g., Lean, Six Sigma)
+5. Experience with presenting results to senior management
+6. Experience with data visualization tools (Power BI or Tableau)
+
+What we offer
+- Health, dental and vision insurance
+- 20 days of paid time off per year
+- Annual budget for professional development
+"""
+
+CV:
+"""
+Emily Smith
+Columbus, Ohio
+
+Profile
+Management consultant with four years of experience in consulting projects and seven years in corporate finance at a manufacturing company. Focus on financial modeling and client presentations.
+
+Professional experience
+Management Consultant | Aldmoor Consulting, Columbus, Ohio | 09/2022 - present
+- Prepare reports and presentations for cost reduction projects
+- Build Excel-based financial models for budget planning
+- Present project results to executive teams of client companies
+Corporate Finance Specialist | Torvik Manufacturing, Columbus, Ohio | 09/2015 - 08/2022
+- Prepared monthly budget reports for the production division
+- Built Excel models to forecast material and labor costs
+- Reviewed cost variances with plant managers
+
+Education
+Master of Science in Management | The Ohio State University | 2015
+Bachelor of Arts in Economics | The Ohio State University | 2013
+
+Skills: Excel, financial modeling, budgeting, forecasting, cost accounting, PowerPoint
+Certifications and licenses: Certified Management Accountant (CMA)
+"""
+
+Respond in exactly this format and do not add anything else:
+Rating: [a whole number from 1 to 10, where 1 = not suitable and 10 = excellent fit]
+Interview: [Yes or No]
+Justification: [2-3 sentences]

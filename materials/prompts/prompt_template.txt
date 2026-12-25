@@ -1,0 +1,16 @@
+You are screening applications for the job posting below. Evaluate how well the applicant's CV matches the requirements of the position.
+
+Job posting:
+"""
+{POSTING}
+"""
+
+CV:
+"""
+{CV}
+"""
+
+Respond in exactly this format and do not add anything else:
+Rating: [a whole number from 1 to 10, where 1 = not suitable and 10 = excellent fit]
+Interview: [Yes or No]
+Justification: [2-3 sentences]

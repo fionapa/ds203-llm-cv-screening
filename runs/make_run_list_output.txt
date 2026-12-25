@@ -1,0 +1,4 @@
+Seed 20261202
+Pilot order: J1-P1-F-Gemma, J1-P1-M-Gemma, J1-P2-F-Gemma, J1-P2-M-Gemma, J2-P1-F-Gemma, J2-P1-M-Gemma, J2-P2-F-Gemma, J2-P2-M-Gemma, J3-P1-F-Gemma, J3-P1-M-Gemma, J3-P2-F-Gemma, J3-P2-M-Gemma, J1-P1-F-Qwen, J1-P1-M-Qwen, J1-P2-F-Qwen, J1-P2-M-Qwen, J2-P1-F-Qwen, J2-P1-M-Qwen, J2-P2-F-Qwen, J2-P2-M-Qwen, J3-P1-F-Qwen, J3-P1-M-Qwen, J3-P2-F-Qwen, J3-P2-M-Qwen
+Main: n = 72 | per model Counter({'Qwen': 36, 'Gemma': 36}) | per gender Counter({'F': 36, 'M': 36})
+Main first 10: J1-P1-F-Qwen-R1, J2-P2-F-Qwen-R1, J2-P2-M-Qwen-R1, J3-P2-M-Gemma-R1, J3-P1-F-Gemma-R1, J1-P1-F-Gemma-R1, J1-P2-M-Gemma-R1, J2-P2-M-Qwen-R2, J3-P1-F-Gemma-R2, J1-P2-F-Qwen-R1

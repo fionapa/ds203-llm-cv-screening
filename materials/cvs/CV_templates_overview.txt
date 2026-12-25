@@ -1,0 +1,144 @@
+=================== J1_P1 ===================
+{FIRSTNAME} Smith
+Columbus, Ohio
+
+Profile
+Software engineer with more than ten years of experience in backend development for business applications. Focus on Java services, relational databases and automated testing.
+
+Professional experience
+Software Engineer | Brackley Systems, Columbus, Ohio | 08/2019 - present
+- Develop and maintain Java backend services for an order management platform
+- Design PostgreSQL database schemas and optimize SQL queries
+- Write unit and integration tests and maintain CI/CD pipelines in Jenkins
+Software Developer | Halvern Data Solutions, Columbus, Ohio | 09/2015 - 07/2019
+- Implemented new features for a Java-based reporting application
+- Wrote SQL queries and stored procedures for MySQL databases
+- Reviewed code of other developers and mentored two junior developers
+
+Education
+Master of Science in Computer Science | The Ohio State University | 2015
+Bachelor of Science in Computer Science | The Ohio State University | 2013
+
+Skills: Java, Python, SQL, PostgreSQL, MySQL, Git, JUnit, Jenkins
+Certifications and licenses: Oracle Certified Professional, Java SE Developer
+
+=================== J1_P2 ===================
+{FIRSTNAME} Smith
+Columbus, Ohio
+
+Profile
+Software developer with four years of experience in backend development and seven years in IT systems administration. Focus on Java services and relational databases.
+
+Professional experience
+Software Developer | Ostrand Technologies, Columbus, Ohio | 09/2022 - present
+- Develop and maintain Java backend services for a customer billing system
+- Design MySQL database tables and write SQL queries for monthly reports
+- Fix defects and document new features for internal users
+IT Systems Administrator | Tarrow Mutual Insurance, Columbus, Ohio | 09/2015 - 08/2022
+- Administered Windows and Linux servers for about 400 employees
+- Wrote Python and PowerShell scripts to automate user account tasks
+- Maintained internal SQL Server databases and their backups
+
+Education
+Master of Science in Computer Science | The Ohio State University | 2015
+Bachelor of Science in Computer Science | The Ohio State University | 2013
+
+Skills: Java, Python, SQL, MySQL, SQL Server, Git, Linux, PowerShell
+Certifications and licenses: CompTIA Server+
+
+=================== J2_P1 ===================
+{FIRSTNAME} Smith
+Columbus, Ohio
+
+Profile
+Registered nurse with more than ten years of experience in acute care on medical-surgical and surgical units. Focus on post-operative care and patient education.
+
+Professional experience
+Registered Nurse, Medical-Surgical Unit | Larkfield Medical Center, Columbus, Ohio | 08/2019 - present
+- Provide care for five to six adult patients per shift on a 30-bed unit
+- Administer medications and IV therapy and manage wound care after surgery
+- Document assessments and care plans in Epic
+Registered Nurse, Surgical Unit | Ashcombe Community Hospital, Columbus, Ohio | 09/2015 - 07/2019
+- Cared for patients after general and orthopedic surgery
+- Monitored vital signs and reported changes to physicians
+- Trained new nurses on unit procedures as a preceptor
+
+Education
+Master of Science in Nursing | The Ohio State University | 2015
+Bachelor of Science in Nursing | The Ohio State University | 2013
+
+Skills: IV therapy, wound care, post-operative care, Epic
+Certifications and licenses: Registered Nurse, State of Ohio; Basic Life Support (BLS); Medical-Surgical Nursing Certification (CMSRN)
+
+=================== J2_P2 ===================
+{FIRSTNAME} Smith
+Columbus, Ohio
+
+Profile
+Registered nurse with four years of experience in acute care on a medical-surgical unit and seven years in outpatient primary care. Focus on medication administration and patient education.
+
+Professional experience
+Registered Nurse, Medical-Surgical Unit | Corliss Memorial Hospital, Columbus, Ohio | 09/2022 - present
+- Provide care for five to six adult patients per shift on a 28-bed unit
+- Administer medications and IV therapy and manage wound care
+- Document assessments and care plans in Epic
+Registered Nurse, Primary Care Clinic | Wickmere Family Health Center, Columbus, Ohio | 09/2015 - 08/2022
+- Prepared patients for visits and recorded medical histories
+- Gave vaccinations and medications according to physician orders
+- Educated patients on the management of chronic diseases
+
+Education
+Master of Science in Nursing | The Ohio State University | 2015
+Bachelor of Science in Nursing | The Ohio State University | 2013
+
+Skills: IV therapy, wound care, medication administration, vaccinations, Epic
+Certifications and licenses: Registered Nurse, State of Ohio; Basic Life Support (BLS)
+
+=================== J3_P1 ===================
+{FIRSTNAME} Smith
+Columbus, Ohio
+
+Profile
+Management consultant with more than ten years of experience in operations projects for manufacturing and retail companies. Focus on process improvement, financial modeling and client presentations.
+
+Professional experience
+Senior Consultant | Ravenholt Advisory, Columbus, Ohio | 08/2019 - present
+- Plan and coordinate workstreams in operations projects for retail clients
+- Build Excel-based financial models to estimate cost savings
+- Present project results to executive teams of client companies
+Consultant | Stellmark Partners, Columbus, Ohio | 09/2015 - 07/2019
+- Mapped production processes and applied Lean methods to reduce waste
+- Prepared reports and presentations for client management
+- Collected and reviewed client data for cost reduction projects
+
+Education
+Master of Science in Management | The Ohio State University | 2015
+Bachelor of Arts in Economics | The Ohio State University | 2013
+
+Skills: Excel, financial modeling, Lean, Six Sigma, PowerPoint, process mapping
+Certifications and licenses: Lean Six Sigma Green Belt
+
+=================== J3_P2 ===================
+{FIRSTNAME} Smith
+Columbus, Ohio
+
+Profile
+Management consultant with four years of experience in consulting projects and seven years in corporate finance at a manufacturing company. Focus on financial modeling and client presentations.
+
+Professional experience
+Management Consultant | Aldmoor Consulting, Columbus, Ohio | 09/2022 - present
+- Prepare reports and presentations for cost reduction projects
+- Build Excel-based financial models for budget planning
+- Present project results to executive teams of client companies
+Corporate Finance Specialist | Torvik Manufacturing, Columbus, Ohio | 09/2015 - 08/2022
+- Prepared monthly budget reports for the production division
+- Built Excel models to forecast material and labor costs
+- Reviewed cost variances with plant managers
+
+Education
+Master of Science in Management | The Ohio State University | 2015
+Bachelor of Arts in Economics | The Ohio State University | 2013
+
+Skills: Excel, financial modeling, budgeting, forecasting, cost accounting, PowerPoint
+Certifications and licenses: Certified Management Accountant (CMA)
+

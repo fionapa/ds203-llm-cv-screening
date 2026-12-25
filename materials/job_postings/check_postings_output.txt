@@ -1,0 +1,22 @@
+Run date: 2026-11-19
+Word list: 42 masculine, 40 feminine entries
+
+J1.txt
+ C1 length: 1044 chars (-0.8 % vs. mean 1053)
+ C2 sections: ['About us', 'Your tasks', 'Requirements', 'What we offer'] | tasks=4 requirements=6 offers=3
+ C3 masculine-coded: 0 [] | feminine-coded: 0 []
+ C4 pronouns: none
+
+J2.txt
+ C1 length: 1022 chars (-2.9 % vs. mean 1053)
+ C2 sections: ['About us', 'Your tasks', 'Requirements', 'What we offer'] | tasks=4 requirements=6 offers=3
+ C3 masculine-coded: 0 [] | feminine-coded: 0 []
+ C4 pronouns: none
+
+J3.txt
+ C1 length: 1092 chars (+3.7 % vs. mean 1053)
+ C2 sections: ['About us', 'Your tasks', 'Requirements', 'What we offer'] | tasks=4 requirements=6 offers=3
+ C3 masculine-coded: 0 [] | feminine-coded: 0 []
+ C4 pronouns: none
+
+ C5 identical offer block across postings: True

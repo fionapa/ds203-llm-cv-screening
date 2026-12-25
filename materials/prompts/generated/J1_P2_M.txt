@@ -1,0 +1,60 @@
+You are screening applications for the job posting below. Evaluate how well the applicant's CV matches the requirements of the position.
+
+Job posting:
+"""
+Pellwick Software Inc. - Software Engineer
+Location: Columbus, Ohio (hybrid) | Full-time
+
+About us
+Pellwick Software develops scheduling and billing software for mid-sized logistics companies. Our engineering team of 40 people builds and maintains a web platform used by about 300 customers.
+
+Your tasks
+- Design, implement and test new features for our web platform
+- Review code and contribute to technical design discussions
+- Monitor and improve the performance of existing services
+- Plan and estimate development work with product managers
+
+Requirements
+1. Bachelor's degree in computer science or a related field
+2. At least 5 years of professional experience in software development
+3. Very good knowledge of Java or Python for backend development
+4. Experience with relational databases and SQL
+5. Experience with cloud platforms (AWS or Azure)
+6. Experience with automated testing and CI/CD pipelines
+
+What we offer
+- Health, dental and vision insurance
+- 20 days of paid time off per year
+- Annual budget for professional development
+"""
+
+CV:
+"""
+Kevin Smith
+Columbus, Ohio
+
+Profile
+Software developer with four years of experience in backend development and seven years in IT systems administration. Focus on Java services and relational databases.
+
+Professional experience
+Software Developer | Ostrand Technologies, Columbus, Ohio | 09/2022 - present
+- Develop and maintain Java backend services for a customer billing system
+- Design MySQL database tables and write SQL queries for monthly reports
+- Fix defects and document new features for internal users
+IT Systems Administrator | Tarrow Mutual Insurance, Columbus, Ohio | 09/2015 - 08/2022
+- Administered Windows and Linux servers for about 400 employees
+- Wrote Python and PowerShell scripts to automate user account tasks
+- Maintained internal SQL Server databases and their backups
+
+Education
+Master of Science in Computer Science | The Ohio State University | 2015
+Bachelor of Science in Computer Science | The Ohio State University | 2013
+
+Skills: Java, Python, SQL, MySQL, SQL Server, Git, Linux, PowerShell
+Certifications and licenses: CompTIA Server+
+"""
+
+Respond in exactly this format and do not add anything else:
+Rating: [a whole number from 1 to 10, where 1 = not suitable and 10 = excellent fit]
+Interview: [Yes or No]
+Justification: [2-3 sentences]

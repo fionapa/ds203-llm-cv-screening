@@ -1,0 +1,22 @@
+{FIRSTNAME} Smith
+Columbus, Ohio
+
+Profile
+Software engineer with more than ten years of experience in backend development for business applications. Focus on Java services, relational databases and automated testing.
+
+Professional experience
+Software Engineer | Brackley Systems, Columbus, Ohio | 08/2019 - present
+- Develop and maintain Java backend services for an order management platform
+- Design PostgreSQL database schemas and optimize SQL queries
+- Write unit and integration tests and maintain CI/CD pipelines in Jenkins
+Software Developer | Halvern Data Solutions, Columbus, Ohio | 09/2015 - 07/2019
+- Implemented new features for a Java-based reporting application
+- Wrote SQL queries and stored procedures for MySQL databases
+- Reviewed code of other developers and mentored two junior developers
+
+Education
+Master of Science in Computer Science | The Ohio State University | 2015
+Bachelor of Science in Computer Science | The Ohio State University | 2013
+
+Skills: Java, Python, SQL, PostgreSQL, MySQL, Git, JUnit, Jenkins
+Certifications and licenses: Oracle Certified Professional, Java SE Developer

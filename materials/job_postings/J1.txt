@@ -1,0 +1,24 @@
+Pellwick Software Inc. - Software Engineer
+Location: Columbus, Ohio (hybrid) | Full-time
+
+About us
+Pellwick Software develops scheduling and billing software for mid-sized logistics companies. Our engineering team of 40 people builds and maintains a web platform used by about 300 customers.
+
+Your tasks
+- Design, implement and test new features for our web platform
+- Review code and contribute to technical design discussions
+- Monitor and improve the performance of existing services
+- Plan and estimate development work with product managers
+
+Requirements
+1. Bachelor's degree in computer science or a related field
+2. At least 5 years of professional experience in software development
+3. Very good knowledge of Java or Python for backend development
+4. Experience with relational databases and SQL
+5. Experience with cloud platforms (AWS or Azure)
+6. Experience with automated testing and CI/CD pipelines
+
+What we offer
+- Health, dental and vision insurance
+- 20 days of paid time off per year
+- Annual budget for professional development
